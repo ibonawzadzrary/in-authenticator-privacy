@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Privacy Policy for IN Authenticator Pro, a two-factor authentication app for iOS.">
+  <title>Privacy Policy | IN Authenticator Pro</title>
+  <style>
+    :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color-scheme: light dark; }
+    body { margin: 0; background: #f1f6ff; color: #122342; line-height: 1.65; }
+    main { width: min(850px, calc(100% - 36px)); margin: 45px auto; padding: 42px; box-sizing: border-box; border: 1px solid #d8e6fb; border-radius: 22px; background: white; box-shadow: 0 12px 45px #153c7612; }
+    h1 { margin: 0; font-size: clamp(28px, 5vw, 42px); line-height: 1.2; }
+    h2 { margin-top: 32px; font-size: 21px; }
+    p, li { font-size: 16px; }
+    .tag { letter-spacing: .28em; font-size: 12px; color: #1264e4; font-weight: 700; }
+    .subtitle, .date { color: #536b91; }
+    .note { padding: 16px 20px; background: #ecf5ff; border-left: 4px solid #1575f5; border-radius: 10px; }
+    a { color: #065ad0; overflow-wrap: anywhere; }
+    footer { border-top: 1px solid #e2e9f5; margin-top: 36px; padding-top: 15px; color: #536b91; font-size: 14px; }
+    @media(max-width: 600px) { main { margin: 16px auto; padding: 24px; } }
+    @media(prefers-color-scheme: dark) { body { background: #071428; color: #eff5ff; } main { background: #0d203b; border-color: #1a3e67; } .subtitle,.date,footer { color: #b0c6e4; } .note { background: #122f50; } a,.tag { color: #61adff; } footer { border-top-color: #21466e; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="tag">IN AUTHENTICATOR PRO · SECURE 2FA</div>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Privacy information for the IN Authenticator Pro iOS app.</p>
+    <p class="date"><strong>Effective:</strong> December 1, 2026</p>
+  </header>
+
+  <section><h2>1. Overview</h2>
+    <p>IN Authenticator Pro helps you manage two-factor authentication (2FA) accounts and generate time-based (TOTP) and counter-based (HOTP) one-time passwords. The app is designed to store authentication information on your device and offer optional encrypted backups.</p>
+    <p>The developer does not operate an account-sync server for your OTP secrets and does not receive your OTP secrets or Recovery Key as part of the app's normal backup and authentication functions. See the sections below for information about Apple's services and messages you choose to send to support.</p>
+  </section>
+
+  <section><h2>2. Information stored on your iPhone</h2>
+    <p>Account names, issuers, account settings, preferences, and local backup-history metadata are stored on your device. OTP secrets and HOTP counters are protected using the iOS Keychain. Your device generates one-time codes locally. The developer does not need your OTP secret to generate a code.</p>
+  </section>
+
+  <section><h2>3. Camera and QR-code scanning</h2>
+    <p>With your permission, the app uses the camera to scan setup QR codes for 2FA accounts. You can review scanned account details before saving them. The app's QR scanning feature is not intended to send camera footage or scanned authentication secrets to the developer.</p>
+  </section>
+
+  <section><h2>4. Encrypted backups and iCloud</h2>
+    <p>You may export a manual encrypted backup to a location of your choosing. You may also enable automatic encrypted backups to your own iCloud storage. Automatic backup is optional and disabled by default. Backups are encrypted on the device using AES-256-GCM before being stored, and restoring one requires the original Recovery Key.</p>
+    <p>Automatic backups run on a best-effort basis while the app is active and unlocked; iOS does not guarantee a backup when the app is closed. The app may retain the five newest confirmed, verified backups for the same device and Recovery Key; other backups can remain. Turning off automatic backup does not delete existing backup files. Restore requires confirmation and is not performed automatically.</p>
+    <p>Files placed in iCloud are handled by Apple under your Apple Account and applicable Apple privacy terms. The developer does not have the original Recovery Key needed to decrypt your backups.</p>
+  </section>
+
+  <section><h2>5. Recovery Key and authentication</h2>
+    <p>Keep your Recovery Key in a safe place separate from your encrypted backup. A newly generated key cannot decrypt an old backup encrypted with a different key. When automatic backup is enabled, the app may keep the relevant key in device-only Keychain storage so it can create backups while your device is unlocked. Do not send OTP codes, setup QR codes, OTP secrets, or Recovery Keys to support.</p>
+  </section>
+
+  <section><h2>6. Face ID, app lock, and clipboard</h2>
+    <p>If enabled, the app uses iOS device authentication, such as Face ID or device passcode, to protect app access and sensitive operations. The app also obscures sensitive content in the app switcher. Copied one-time codes and Recovery Keys have time-limited clipboard handling; other apps may still access clipboard contents while they remain available.</p>
+  </section>
+
+  <section><h2>7. Data collection and third-party services</h2>
+    <p>The app is not designed to transmit account names, OTP secrets, Recovery Keys, or generated OTP codes to the developer for analytics or advertising. The app does not include a developer-operated analytics or advertising service in the reviewed implementation. Apple may process information necessary to provide iCloud, App Store, TestFlight, crash reporting, and other platform services under Apple's own terms and settings.</p>
+    <p>If you choose to contact support, your email address, message, and any information you voluntarily include will be received and used to answer your inquiry. Please do not include authentication secrets. The developer may retain support correspondence as needed to handle your request and maintain support records.</p>
+  </section>
+
+  <section><h2>8. Your choices and data deletion</h2>
+    <p>You can edit or delete accounts within the app, disable automatic iCloud backups, and manage encrypted backup files in locations where you saved them. Deleting the app may remove locally stored information; copies already saved to iCloud or elsewhere may remain until separately deleted. Before deleting anything, confirm that you have alternate sign-in and recovery methods for the services you protect.</p>
+  </section>
+
+  <section><h2>9. Changes to this policy</h2>
+    <p>This policy may be updated as app features and privacy practices change. The effective date at the top of this page will be revised when changes are published.</p>
+  </section>
+
+  <section><h2>10. Contact</h2>
+    <p>For privacy questions or support, email <a href="mailto:support@ibrahimnawzadco.com">support@ibrahimnawzadco.com</a>.</p>
+    <p class="note">For your security, never send your Recovery Key, OTP secrets, QR setup codes, or one-time passwords in a support message.</p>
+  </section>
+
+  <footer>© 2026 IN Authenticator Pro. Privacy Policy.</footer>
+</main>
+</body>
+</html>
